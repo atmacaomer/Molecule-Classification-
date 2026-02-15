@@ -1,0 +1,4 @@
+Model,Test_ROC_AUC
+GCN,0.7501
+GAT,0.8142
+GIN,0.8385
